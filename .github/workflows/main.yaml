@@ -1,0 +1,13 @@
+name: release node-js app actions-test
+
+on:
+  push:
+    branches: 
+      - master
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: check repo
